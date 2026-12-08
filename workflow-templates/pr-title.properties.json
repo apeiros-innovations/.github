@@ -1,0 +1,7 @@
+{
+  "name": "Apeiros semantic PR titles",
+  "description": "Validate PR titles using Common. Copy .commitlintrc.yaml from the pinned Common revision into the repository root.",
+  "categories": [
+    "continuous-integration"
+  ]
+}
